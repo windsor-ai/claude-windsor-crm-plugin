@@ -1,0 +1,7 @@
+{
+  "windsor-crm": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/crm/",
+    "description": "Windsor.ai for CRM: HubSpot, Salesforce, Pipedrive, GoHighLevel, Zoho CRM and ActiveCampaign data and write actions"
+  }
+}
